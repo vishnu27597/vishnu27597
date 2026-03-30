@@ -19,10 +19,10 @@ My work sits at the boundary where deterministic systems meet probabilistic AI d
 
 ## 🔧 What I Build
 
-- **SaaS Platforms at Scale** — Led Amazon's first SaaS Order Management System (SmartHub), integrating Flipkart, Myntra, Meesho, and Shopify into a unified pipeline
-- **API Ecosystems** — Designed SmartConnect, the fulfillment API suite powering order processing across 2,600+ warehouses with 19+ third-party connectors
-- **MCP Servers & AI Agents** — Building Model Context Protocol servers that give AI agents (Claude, ChatGPT, Cursor) direct access to e-commerce seller APIs
-- **Evaluation Frameworks** — Defining behavior specifications and system reliability metrics that go beyond vanity KPIs
+- **SaaS Platforms at Scale**: Led Amazon's first SaaS Order Management System (SmartHub), integrating Flipkart, Myntra, Meesho, and Shopify into a unified pipeline
+- **API Ecosystems**: Designed SmartConnect, the fulfillment API suite powering order processing across 2,600+ warehouses with 19+ third-party connectors
+- **MCP Servers & AI Agents**: Building Model Context Protocol servers that give AI agents (Claude, ChatGPT, Cursor) direct access to e-commerce seller APIs
+- **Evaluation Frameworks**: Defining behavior specifications and system reliability metrics that go beyond vanity KPIs
 
 ## 📊 Impact by the Numbers
 
@@ -49,9 +49,9 @@ A Model Context Protocol (MCP) server that provides AI agents with direct access
 > **Why this matters:** MCP servers are the interface layer between AI agents and real-world business systems. This project demonstrates how a PM thinks about agent-API integration not just the code, but the behavior contracts, error handling, and multi-platform compatibility.
 
 ### 🔜 Coming Soon
-- **AI System Evaluation Framework** — Evaluation rubrics, drift monitoring, and failure analysis templates for e-commerce AI features
-- **E-commerce RAG for Product Discovery** — A retrieval-augmented generation system with behavior specs, chunking strategy, and fallback logic
-- **Logistics Agentic Workflow** — Multi-agent setup simulating logistics escalation resolution using domain expertise in fulfillment
+- **AI System Evaluation Framework**: Evaluation rubrics, drift monitoring, and failure analysis templates for e-commerce AI features
+- **E-commerce RAG for Product Discovery**: A retrieval-augmented generation system with behavior specs, chunking strategy, and fallback logic
+- **Logistics Agentic Workflow**: Multi-agent setup simulating logistics escalation resolution using domain expertise in fulfillment
 
 ## 🧠 How I Think About AI Products
 
@@ -61,7 +61,7 @@ I approach AI product management through three lenses:
 Instead of "the model should answer questions," I define: "Given a seller query about shipment delays, the system must retrieve the relevant order within 2 seconds, provide a status update with tracking info, and escalate to a human agent if confidence is below 0.7."
 
 **2. Evaluation Frameworks over Vanity Metrics**
-I measure what matters: retrieval accuracy, hallucination rate, latency percentiles, fallback trigger rates — not just DAU or CTR.
+I measure what matters: retrieval accuracy, hallucination rate, latency percentiles, fallback trigger rates not just DAU or CTR.
 
 **3. Failure Mode Design**
 Every AI system I spec includes explicit failure modes: What happens when retrieval fails? When the model hallucinates? When latency exceeds SLA? The fallback path is as important as the happy path.

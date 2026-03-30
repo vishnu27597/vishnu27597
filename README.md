@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vishnu27597/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishnu27597@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vishnu-portfolio.manus.space)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vishnu27597.manus.space)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vishnu27597)
 
 </div>
@@ -129,7 +129,7 @@ I'm always open to conversations about AI product management, system design, and
 
 <div align="center">
 
-**[LinkedIn](https://linkedin.com/in/vishnu27597/)** · **[Email](mailto:vishnu27597@gmail.com)** · **[Portfolio](https://vishnu-portfolio.manus.space)**
+**[LinkedIn](https://linkedin.com/in/vishnu27597/)** · **[Email](mailto:vishnu27597@gmail.com)** · **[Portfolio](https://vishnu27597.manus.space)**
 
 </div>
 

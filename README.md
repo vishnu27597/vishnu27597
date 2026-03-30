@@ -15,7 +15,7 @@
 
 I'm a Product Manager with 6+ years of experience at the intersection of **AI systems** and **e-commerce at scale**. At Amazon, I've built and scaled platforms that process 30K+ daily orders, serve 19K+ pincodes, and contribute ~5% of Amazon India's gross merchandise sales.
 
-My work sits at the boundary where deterministic systems meet probabilistic AI — defining how systems should behave, building evaluation frameworks to ensure they do, and designing fallback mechanisms for when they don't.
+My work sits at the boundary where deterministic systems meet probabilistic AI defining how systems should behave, building evaluation frameworks to ensure they do, and designing fallback mechanisms for when they don't.
 
 ## 🔧 What I Build
 
@@ -46,7 +46,7 @@ My work sits at the boundary where deterministic systems meet probabilistic AI �
 ### [`flipkart-mcp-server`](https://github.com/vishnu27597/flipkart-mcp-server)
 A Model Context Protocol (MCP) server that provides AI agents with direct access to Flipkart Seller APIs. Supports Listings V3, Shipment V3, and Reports API domains. Compatible with Claude Desktop, Cursor, and ChatGPT via bridge.
 
-> **Why this matters:** MCP servers are the interface layer between AI agents and real-world business systems. This project demonstrates how a PM thinks about agent-API integration — not just the code, but the behavior contracts, error handling, and multi-platform compatibility.
+> **Why this matters:** MCP servers are the interface layer between AI agents and real-world business systems. This project demonstrates how a PM thinks about agent-API integration not just the code, but the behavior contracts, error handling, and multi-platform compatibility.
 
 ### 🔜 Coming Soon
 - **AI System Evaluation Framework** — Evaluation rubrics, drift monitoring, and failure analysis templates for e-commerce AI features
@@ -125,7 +125,7 @@ Every AI system I spec includes explicit failure modes: What happens when retrie
 
 ## 📬 Let's Connect
 
-I'm always open to conversations about AI product management, system design, and new opportunities. If you're building at the intersection of AI and commerce — or hiring PMs who can bridge the gap between engineering and business — I'd love to chat.
+I'm always open to conversations about AI product management, system design, and new opportunities. If you're building at the intersection of AI and commerce or hiring PMs who can bridge the gap between engineering and business I'd love to chat.
 
 <div align="center">
 
